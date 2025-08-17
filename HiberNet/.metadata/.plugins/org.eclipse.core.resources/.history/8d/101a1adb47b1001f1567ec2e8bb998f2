@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<! ELEMENT books (book*)>
+<! ELEMENT book((bookname | booktitle),author+,price,publication?)>
+<! ELEMENT bookname(#PCDATA)>
+<! ELEMENT booktitle(#PCDATA)>
+<! ELEMENT author(#PCDATA)>
+<! ELEMENT ptice(#PCDATA)>
+<! ELEMENT publication(#PCDATA)>
+<?xml version="1.0" encoding="UTF-8"?>

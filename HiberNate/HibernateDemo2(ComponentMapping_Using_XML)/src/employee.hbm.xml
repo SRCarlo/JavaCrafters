@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC 
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	<class name="com.Model.Employee" table="Employee103">
+		<id name="eid" type="int" column="Enumber">
+			<generator class="assigned"></generator>
+		</id>
+		<property name="ename" length="20" column="Ename"></property>
+		<property name="esal" length="7" column="Esalary"></property>
+
+		<component name="addr" class="com.Model.Address">
+			<property name="hno" length="3" column="Hnumber"></property>
+			<property name="hname" length="30" column="Hname"></property>
+			<property name="street" length="30" column="Area"></property>
+			<property name="city" length="30" column="City"></property>
+		</component>
+	</class>
+</hibernate-mapping>

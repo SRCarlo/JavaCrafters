@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC 
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+
+
+	<class name="Employee" table="Employee106"
+		discriminator-value="e">
+		<id name="eid" column="Eid" length="10">
+			<generator class="assigned"></generator>
+		</id>
+		<property name="ename" column="EName" length="10" />
+		<property name="esal" column="ESalary" length="10" />
+	</class>
+
+
+	<class name="PerEmployee" table="Employee106P">
+		<id name="eid" column="Eid" length="10">
+			<generator class="assigned"></generator>
+		</id>
+		<property name="designation" column="Designations"
+			length="10" />
+		<property name="department" column="DepartmentName"
+			length="10" />
+	</class>
+
+
+	<class name="TempEmployee" table="Employee106T">
+		<id name="eid" column="Eid" length="10">
+			<generator class="assigned"></generator>
+		</id>
+		<property name="workingDays" column="WorkingDays" length="10" />
+		<property name="contractorName" column="ContractorName"
+			length="10" />
+	</class>
+
+</hibernate-mapping>

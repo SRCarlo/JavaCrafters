@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE employee SYSTEM "./books.dtd">
+<books>
+	<book>
+		<bookname>Python</bookname>
+		<author>Naoe</author>
+		<price>1900</price>
+		<publication>TomcatTech</publication>
+	</book>
+	<book>
+		<bookname>Rust</bookname>
+		<author>Joker</author>
+		<price>2000</price>
+
+	</book>
+</books>

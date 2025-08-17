@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC 
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="Employee" table="Employee108">
+		<id name="eid" type="int" column="Eid" length="3">
+			<generator class="assigned"></generator>
+		</id>
+		<property name="ename" column="Ename" length="10"></property>
+		<property name="esal" column="Esal" length="7"></property>
+
+		<joined-subclass name="PerEmployee"
+			table="Employee108P">
+			<key column="eid"></key>
+			<property name="designation" column="Designation"
+				length="10"></property>
+			<property name="department" column="DepartmentName"
+				length="10"></property>
+		</joined-subclass>
+
+		<joined-subclass name="TempEmployee"
+			table="Employee108T">
+			<key column="eid"></key>
+			<property name="workingDays" column="WorkingDays"
+				length="30"></property>
+			<property name="contractorName" column="ContractorName"
+				length="30"></property>
+		</joined-subclass>
+
+	</class>
+</hibernate-mapping>

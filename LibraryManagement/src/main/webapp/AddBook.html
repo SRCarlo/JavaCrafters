@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="ISO-8859-1">
+    <title>Add Book</title>
+    <style>
+        table {
+            width: 50%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="text-align: center;">Add Book</h2>
+    <form action="AddBookServlet" method="post">
+        <table border="1">
+            <tr>
+                <th colspan="2">Enter Book Details</th>
+            </tr>
+            <tr>
+                <td>Enter Book ID:</td>
+                <td><input type="number" name="bookId" required></td>
+            </tr>
+            <tr>
+                <td>Enter Book Name:</td>
+                <td><input type="text" name="bookName" required></td>
+            </tr>
+            <tr>
+                <td>Enter Price:</td>
+                <td><input type="number" name="price" required></td>
+            </tr>
+            <tr>
+                <td>Enter Quantity:</td>
+                <td><input type="number" name="quantity" required></td>
+            </tr>
+            <tr>
+                <td colspan="4" style="text-align: center;">
+                    <input type="submit" value="Add">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
